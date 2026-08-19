@@ -1,0 +1,28 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/public",
+  "devCommand": "npm run dev",
+  "framework": "vite",
+  "env": {
+    "VITE_YOUTUBE_API_KEY": {
+      "description": "YouTube Data API v3 key from Google Cloud Console"
+    },
+    "VITE_GOOGLE_API_KEY": {
+      "description": "Google Generative AI (Gemini) API key from https://aistudio.google.com"
+    },
+    "PORT": {
+      "description": "Server port (optional, defaults to 3000)",
+      "value": "3000"
+    },
+    "BASE_PATH": {
+      "description": "Base URL path for the application (optional, defaults to /)",
+      "value": "/"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
